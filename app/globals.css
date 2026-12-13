@@ -553,3 +553,16 @@ html, main { overflow-x: clip; }
 .card-r--photo img { width: 100%; height: 100%; object-fit: cover; padding: 0; border-radius: inherit; }
 @media (max-width: 860px) { .card-r--photo { aspect-ratio: 4 / 3; } }
 .card-r--photo { aspect-ratio: 4 / 3; align-self: center; height: auto; }
+/* hero reel + menu photo: whole image visible, blurred copy fills the frame */
+.hero-reel .slide, .menu-photo .mp { position: absolute; inset: 0; overflow: hidden; }
+.hero-reel .slide { clip-path: inset(100% 0 0 0); }
+.hero-reel .slide img, .menu-photo .mp img { position: absolute; inset: 0; width: 100%; height: 100%; clip-path: none; opacity: 1; transform: none; }
+.hero-reel .slide .bg, .menu-photo .mp .bg { object-fit: cover; filter: blur(26px) brightness(0.55) saturate(1.2); transform: scale(1.2); }
+.hero-reel .slide .fg, .menu-photo .mp .fg { object-fit: contain; }
+.menu-photo .mp { opacity: 0; transform: scale(1.06); transition: opacity 0.6s var(--ease), transform 1.2s var(--ease); }
+.menu-photo .mp.on { opacity: 1; transform: none; }
+.hero-reel figcaption { z-index: 5; }
+@media (max-width: 900px) {
+  .hero-reel { aspect-ratio: 4 / 5; max-height: 66svh; width: 100%; }
+  .hero-side { width: 100%; }
+}

@@ -20,14 +20,14 @@ export default function Hero() {
 
   useEffect(() => {
     const el = reelRef.current!;
-    const pics = Array.from(el.querySelectorAll("img"));
+    const pics = Array.from(el.querySelectorAll<HTMLElement>(".slide"));
     gsap.set(pics[0], { clipPath: "inset(0% 0 0 0)" });
     if (reduced()) return;
     let i = 0;
     let timer: ReturnType<typeof setInterval>;
     const intro = () => {
       gsap.from(el, { clipPath: "inset(100% 0 0 0 round 22px)", duration: 1.6, ease: "expo.inOut" });
-      gsap.from(pics[0], { scale: 1.3, duration: 2, ease: "expo.out" });
+      gsap.from(pics[0].querySelector(".fg"), { scale: 1.15, duration: 2, ease: "expo.out" });
       gsap.from(".hero-foot > *", { y: 30, opacity: 0, stagger: 0.1, duration: 1.2, delay: 0.5, ease: "expo.out" });
       gsap.from(".hero-glasses", { scale: 0, rotate: -40, duration: 1.4, delay: 0.5, ease: "elastic.out(1, 0.5)" });
       timer = setInterval(() => {
@@ -36,7 +36,7 @@ export default function Hero() {
         const next = pics[i];
         gsap.set(pics, { zIndex: 0 });
         gsap.set(prev, { zIndex: 1 });
-        gsap.fromTo(next, { zIndex: 2, clipPath: "inset(100% 0 0 0)", scale: 1.25 }, { clipPath: "inset(0% 0 0 0)", scale: 1, duration: 1.3, ease: "expo.inOut" });
+        gsap.fromTo(next, { zIndex: 2, clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 1.3, ease: "expo.inOut" });
         const k = i;
         gsap.delayedCall(0.65, () => setCap(reel[k].t));
       }, 2600);
@@ -61,7 +61,10 @@ export default function Hero() {
           <div className="hero-side">
             <figure className="hero-reel" ref={reelRef} data-cursor="Roar">
               {reel.map((r, k) => (
-                <img key={r.i.src} src={asset(r.i.src)} alt={r.t} width={r.i.w} height={r.i.h} loading={k < 2 ? "eager" : "lazy"} fetchPriority={k === 0 ? "high" : "auto"} />
+                <div className="slide" key={r.i.src}>
+                  <img className="bg" src={asset(r.i.src)} alt="" aria-hidden="true" loading={k < 2 ? "eager" : "lazy"} />
+                  <img className="fg" src={asset(r.i.src)} alt={r.t} width={r.i.w} height={r.i.h} loading={k < 2 ? "eager" : "lazy"} fetchPriority={k === 0 ? "high" : "auto"} />
+                </div>
               ))}
               <figcaption aria-live="polite">{cap}</figcaption>
             </figure>

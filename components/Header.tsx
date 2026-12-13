@@ -100,7 +100,10 @@ export default function Header() {
           </nav>
           <div className="menu-photo">
             {menuPhotos.map((p, i) => (
-              <img key={p.src} src={asset(p.src)} alt="" className={i === hover ? "on" : ""} loading="lazy" />
+              <div key={p.src} className={`mp ${i === hover ? "on" : ""}`}>
+                <img className="bg" src={asset(p.src)} alt="" loading="lazy" />
+                <img className="fg" src={asset(p.src)} alt="" loading="lazy" />
+              </div>
             ))}
             <img className="mark" src={asset("/img/cropped-Logo-white.png")} alt="" style={{ opacity: 1, transform: "none", position: "absolute", inset: "auto auto 18px 20px", width: 64, height: "auto" }} />
           </div>
