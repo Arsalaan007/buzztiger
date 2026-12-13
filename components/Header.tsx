@@ -114,7 +114,7 @@ export default function Header() {
           </div>
         </div>
       </div>
-      <div className="pt" aria-hidden="true"><img src={asset("/img/cropped-Logo-dark.png")} alt="" /></div>
+      <div className="pt" aria-hidden="true"><img src={asset("/img/Logo-white.png")} alt="" width={524} height={108} /></div>
     </>
   );
 }
