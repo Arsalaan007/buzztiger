@@ -5,7 +5,7 @@ import TLink from "../TLink";
 import { Arrow } from "../Icons";
 import { gsap, ScrollTrigger, asset } from "@/lib/gsap";
 import type { WorkItem } from "@/lib/data";
-import WorkCarousel from "./WorkCarousel";
+import WorkMasonry from "./WorkMasonry";
 
 /** Pinned horizontal gallery: vertical scroll drives the track sideways. Falls back to swipe on small screens. */
 export default function WorkScroller({ items }: { items: WorkItem[] }) {
@@ -40,7 +40,7 @@ export default function WorkScroller({ items }: { items: WorkItem[] }) {
                 <TLink href="/work/" className="btn ghost" style={{ marginTop: 10 }}>All projects <span className="dot"><Arrow /></span></TLink>
               </div>
             </div>
-        <WorkCarousel items={items} />
+        <WorkMasonry items={items} />
         <div className="hz-scroll" style={{ overflowX: "auto", scrollbarWidth: "none" }}>
           <div className="hz-track">
             <div className="hz-intro">

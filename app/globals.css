@@ -584,3 +584,13 @@ html, main { overflow-x: clip; }
   .wc { display: block; }
   .hz-scroll { display: none; }
 }
+/* mobile/tablet masonry for selected work */
+.wm { display: none; columns: 2; column-gap: 10px; }
+.wm-item { break-inside: avoid; margin: 0 0 10px; display: block; }
+.wm-item img { width: 100%; height: auto; border-radius: 16px; background: var(--coal); }
+.wm-item figcaption { font-size: 0.78rem; line-height: 1.35; color: rgba(255, 255, 255, 0.65); padding: 8px 4px 4px; }
+@media (max-width: 860px) {
+  .wm { display: block; }
+  .hz-scroll, .wc { display: none; }
+}
+@media (min-width: 600px) and (max-width: 860px) { .wm { columns: 3; column-gap: 14px; } .wm-item { margin-bottom: 14px; } }

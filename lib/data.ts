@@ -256,7 +256,7 @@ export const work: WorkItem[] = [
   W("Branding", "Educate Girls, Walk a mile", img("brand", 6)),
   W("Branding", "Botany Bar, hamper cover", img("brand", 13)),
   W("Photography", "Snack range, packshots", img("snacks", 1)),
-  W("Social", "Bombay Munchies, Love is", img("social", 14)),
+  W("Social", "Bombay Munchies, Christmas", img("social", 14)),
   W("Photography", "Jewellery close-ups", img("jewellery", 2)),
   W("Branding", "Mr Crumb, loyalty card", img("brand", 14)),
   W("Social", "Traditions Indian Art, colour tones", img("social", 10)),
