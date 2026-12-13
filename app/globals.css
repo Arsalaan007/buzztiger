@@ -566,3 +566,4 @@ html, main { overflow-x: clip; }
   .hero-reel { aspect-ratio: 4 / 5; max-height: 66svh; width: 100%; }
   .hero-side { width: 100%; }
 }
+.hero-reel { margin: 0; }
