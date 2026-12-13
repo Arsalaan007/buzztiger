@@ -567,3 +567,20 @@ html, main { overflow-x: clip; }
   .hero-side { width: 100%; }
 }
 .hero-reel { margin: 0; }
+/* mobile/tablet work carousel */
+.wc { display: none; position: relative; overflow: hidden; touch-action: pan-y; }
+.wc-track { display: flex; align-items: center; width: max-content; cursor: grab; }
+.wc-track:active { cursor: grabbing; }
+.wc-card { position: relative; flex: none; margin: 0; aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; background: var(--coal); user-select: none; -webkit-user-select: none; }
+.wc-card img { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.wc-card .bg { object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); transform: scale(1.2); }
+.wc-card .fg { object-fit: contain; }
+.wc-card figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: center; }
+.wc-card figcaption span { background: rgba(0, 0, 0, 0.66); backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.wc-dots { display: flex; justify-content: center; gap: 8px; margin-top: 22px; }
+.wc-dots button { width: 8px; height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.25); transition: width 0.4s var(--ease), background 0.3s; padding: 0; }
+.wc-dots button.on { width: 26px; background: var(--orange); }
+@media (max-width: 860px) {
+  .wc { display: block; }
+  .hz-scroll { display: none; }
+}
