@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import TLink from "@/components/TLink";
 import { Arrow } from "@/components/Icons";
-import { team, img } from "@/lib/data";
+import { team } from "@/lib/data";
 import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
@@ -12,7 +12,6 @@ export const metadata: Metadata = {
 
 export default function Team() {
   const [founder, ...rest] = team;
-  const g1 = img("people", 1), g2 = img("people", 2);
   return (
     <>
       <PageHero crumb={[{ label: "Team" }]} title={<>The tigers<br />behind the <span className="o">roar.</span></>}>
@@ -51,13 +50,6 @@ export default function Team() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="pad-s" style={{ background: "var(--black)", paddingTop: 0 }}>
-        <div className="wrap split2" style={{ alignItems: "stretch" }}>
-          <div className="wide-pic" style={{ height: "auto", aspectRatio: "3/2" }}><img data-parallax="6" src={asset(g1.src)} alt="Team Buzz Tiger" width={g1.w} height={g1.h} loading="lazy" /></div>
-          <div className="wide-pic" style={{ height: "auto", aspectRatio: "3/2" }}><img data-parallax="-6" src={asset(g2.src)} alt="Team Buzz Tiger" width={g2.w} height={g2.h} loading="lazy" /></div>
         </div>
       </section>
 
