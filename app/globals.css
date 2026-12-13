@@ -594,3 +594,11 @@ html, main { overflow-x: clip; }
   .hz-scroll, .wc { display: none; }
 }
 @media (min-width: 600px) and (max-width: 860px) { .wm { columns: 3; column-gap: 14px; } .wm-item { margin-bottom: 14px; } }
+/* illustrations replaced by photos: fill their frames */
+.item img { object-fit: cover; padding: 0; aspect-ratio: 4 / 3; }
+.item h3 { padding-top: 18px; }
+.sd-hero .pic { aspect-ratio: 4 / 3; }
+.sd-hero .pic img { object-fit: cover; }
+.split2 .pic img { aspect-ratio: 4 / 3; object-fit: cover; height: auto; }
+.hover-img { aspect-ratio: 4 / 3; width: 340px; }
+.hover-img img { object-fit: cover; }

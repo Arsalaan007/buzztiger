@@ -33,3 +33,7 @@ To receive submissions directly, create a form endpoint (Formspree, Web3Forms, B
 - `components/home/WorkScroller.tsx` pinned horizontal gallery
 - `components/Cursor.tsx` cursor, magnetic buttons, sunglasses glints that follow the pointer
 - Everything respects `prefers-reduced-motion`.
+
+## Photo credits
+Service and about-page photos are from [Unsplash](https://unsplash.com) (free to use under the Unsplash License).
+All other images are Buzz Tiger's own client work.
