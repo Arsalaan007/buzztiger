@@ -542,3 +542,14 @@ html, main { overflow-x: clip; }
   .tgrid { grid-template-columns: 1fr; }
   .tgrid > .tcard, .tgrid > .tcard:last-child { grid-column: auto; min-height: 320px; }
 }
+/* mobile gallery: card width follows the screen, whole image visible */
+@media (max-width: 860px) {
+  .hz-track { align-items: flex-start; gap: 14px; }
+  .hz-scroll { scroll-padding-inline: var(--gutter); }
+  .hz-card { height: auto; width: min(80vw, 420px); scroll-snap-align: start; }
+  .hz-card img { width: 100%; height: auto; max-height: 72svh; object-fit: cover; }
+}
+.card-r--photo { background: transparent; }
+.card-r--photo img { width: 100%; height: 100%; object-fit: cover; padding: 0; border-radius: inherit; }
+@media (max-width: 860px) { .card-r--photo { aspect-ratio: 4 / 3; } }
+.card-r--photo { aspect-ratio: 4 / 3; align-self: center; height: auto; }

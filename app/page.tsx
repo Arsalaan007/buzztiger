@@ -75,7 +75,7 @@ export default function Home() {
                     </TLink>
                   </div>
                 </div>
-                <div className="card-r"><img src={asset(s.hero.src)} alt="" width={s.hero.w} height={s.hero.h} loading="lazy" /></div>
+                <div className="card-r card-r--photo"><img src={asset((s.card ?? s.hero).src)} alt={`${s.name} work by Buzz Tiger`} width={(s.card ?? s.hero).w} height={(s.card ?? s.hero).h} loading="lazy" /></div>
               </article>
             ))}
           </div>

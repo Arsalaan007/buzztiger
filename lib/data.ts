@@ -43,6 +43,7 @@ export type Service = {
   body: string[];
   items: { name: string; img?: Img }[];
   hero: Img;
+  card?: Img;
   work?: Img[];
 };
 
@@ -275,5 +276,8 @@ export const work: WorkItem[] = [
   W("Social", "Bootcamp launch, Botany Bar", img("social", 19)),
   W("Web", "Sarah Jane Dias, website", img("web", 2)),
   W("Photography", "Snack range, lifestyle", img("snacks", 5)),
-  W("Branding", "Buzz Tiger, scented candles", img("candle", 1)),
+  W("Branding", "The Poppi Inc, scented candles", img("candle", 1)),
 ];
+
+/* home-page service cards: collages of Buzz Tiger's own work (public/img/svc) */
+for (const sv of services) sv.card = { src: `/img/svc/${sv.slug}.webp`, w: 1400, h: 1050 };
