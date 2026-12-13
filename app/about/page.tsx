@@ -5,7 +5,7 @@ import Marquee from "@/components/Marquee";
 import Words from "@/components/Words";
 import { Arrow, Bolt, principleIcons } from "@/components/Icons";
 import { principles, stats, img, press, services } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, srcset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "About",
@@ -40,7 +40,7 @@ export default function About() {
 
       <section style={{ paddingBottom: "clamp(60px,8vw,120px)" }}>
         <div className="wrap">
-          <div className="wide-pic"><img data-zoom src={asset(p.src)} alt="The Buzz Tiger team holding tiger masks" width={p.w} height={p.h} /></div>
+          <div className="wide-pic"><img data-zoom src={asset(p.src)} srcSet={srcset(p)} sizes="(max-width: 860px) 92vw, 50vw" alt="The Buzz Tiger team holding tiger masks" width={p.w} height={p.h} /></div>
         </div>
       </section>
 
@@ -69,7 +69,7 @@ export default function About() {
                 <h2 className="d d-m" data-split>{s.t}</h2>
                 <p style={{ marginTop: 24, color: "var(--grey)", fontSize: "1.1rem", maxWidth: "48ch" }} data-reveal>{s.d}</p>
               </div>
-              <div className="pic" data-reveal><img src={asset(s.i.src)} alt="" width={s.i.w} height={s.i.h} loading="lazy" /></div>
+              <div className="pic" data-reveal><img src={asset(s.i.src)} srcSet={srcset(s.i)} sizes="(max-width: 860px) 92vw, 50vw" alt="" width={s.i.w} height={s.i.h} loading="lazy" /></div>
             </div>
           ))}
         </div>
@@ -131,7 +131,7 @@ export default function About() {
             <TLink href="/team/" className="btn ghost">Meet the team <span className="dot"><Arrow /></span></TLink>
           </div>
           <div className="press" data-reveal="stagger">
-            {press.map((x) => <figure key={x.n}><img src={asset(x.i.src)} alt={x.n} loading="lazy" width={x.i.w} height={x.i.h} /><figcaption>{x.n}</figcaption></figure>)}
+            {press.map((x) => <figure key={x.n}><img src={asset(x.i.src)} srcSet={srcset(x.i)} sizes="(max-width: 760px) 46vw, 24vw" alt={x.n} loading="lazy" width={x.i.w} height={x.i.h} /><figcaption>{x.n}</figcaption></figure>)}
           </div>
         </div>
       </section>

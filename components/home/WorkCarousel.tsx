@@ -2,7 +2,7 @@
 /* Mobile / tablet: auto-playing, draggable, centred carousel (framer-motion). */
 import { animate, motion, useMotionValue, type PanInfo } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { asset } from "@/lib/asset";
+import { asset, srcset } from "@/lib/asset";
 import type { WorkItem } from "@/lib/data";
 
 const GAP = 14;
@@ -74,8 +74,8 @@ export default function WorkCarousel({ items }: { items: WorkItem[] }) {
             transition={{ type: "spring", stiffness: 160, damping: 26 }}
             aria-hidden={k !== i}
           >
-            <img className="bg" src={asset(it.src)} alt="" loading="lazy" draggable={false} />
-            <img className="fg" src={asset(it.src)} alt={it.t} width={it.w} height={it.h} loading="lazy" draggable={false} />
+            <img className="bg" src={asset(it.src)} srcSet={srcset(it)} sizes="200px" alt="" loading="lazy" draggable={false} />
+            <img className="fg" src={asset(it.src)} srcSet={srcset(it)} sizes="(max-width: 600px) 80vw, 460px" alt={it.t} width={it.w} height={it.h} loading="lazy" draggable={false} />
             <figcaption><span>{it.t}</span></figcaption>
           </motion.figure>
         ))}

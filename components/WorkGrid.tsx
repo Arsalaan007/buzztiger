@@ -1,4 +1,5 @@
 "use client";
+import { srcset } from "@/lib/asset";
 import { useEffect, useRef, useState } from "react";
 import { Arrow, ArrowL } from "./Icons";
 import { gsap, Flip, asset } from "@/lib/gsap";
@@ -49,7 +50,7 @@ export default function WorkGrid({ items }: { items: WorkItem[] }) {
         {shown.map((w, i) => (
           <figure key={w.src} data-flip-id={w.src} data-cursor="View" tabIndex={0} role="button" aria-label={`Open ${w.t}`}
             onClick={() => setOpen(i)} onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setOpen(i))}>
-            <img src={asset(w.src)} alt={w.t} width={w.w} height={w.h} loading={i < 6 ? "eager" : "lazy"} />
+            <img src={asset(w.src)} srcSet={srcset(w)} sizes="(max-width: 600px) 92vw, (max-width: 1000px) 46vw, 31vw" alt={w.t} width={w.w} height={w.h} loading={i < 6 ? "eager" : "lazy"} />
             <figcaption><span>{w.t}</span><span>{w.cat}</span></figcaption>
           </figure>
         ))}
@@ -57,7 +58,7 @@ export default function WorkGrid({ items }: { items: WorkItem[] }) {
       {cur && (
         <div className="lb" role="dialog" aria-modal="true" aria-label={cur.t} onClick={(e) => e.target === e.currentTarget && setOpen(null)}>
           <button className="round lb-close" onClick={() => setOpen(null)} aria-label="Close" autoFocus>✕</button>
-          <img src={asset(cur.src)} alt={cur.t} />
+          <img src={asset(cur.src)} srcSet={srcset(cur)} sizes="100vw" alt={cur.t} />
           <div className="lb-bar">
             <span><b>{cur.t}</b> <span className="muted">· {cur.cat}</span></span>
             <span style={{ display: "flex", gap: 10 }}>

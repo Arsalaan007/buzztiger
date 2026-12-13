@@ -14,3 +14,7 @@ export const pageUrl = (href: string) => {
   const clean = href.replace(/^\//, "");
   return b + (clean === "" ? "index.html" : clean.replace(/\/?$/, "/") + "index.html");
 };
+
+/** Responsive sources: a 720px "-sm" copy exists for every image wider than 760px. */
+export const srcset = (img: { src: string; w: number }) =>
+  img.w > 760 ? `${asset(img.src.replace(/\.webp$/, "-sm.webp"))} 720w, ${asset(img.src)} ${img.w}w` : undefined;

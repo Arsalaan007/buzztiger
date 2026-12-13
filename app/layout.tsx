@@ -8,6 +8,7 @@ import Preloader from "@/components/Preloader";
 import SmoothScroll from "@/components/SmoothScroll";
 import Cursor from "@/components/Cursor";
 import Animate from "@/components/Animate";
+import ImageWarmup from "@/components/ImageWarmup";
 
 const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <Cursor />
         <Animate />
+        <ImageWarmup />
       </body>
     </html>
   );

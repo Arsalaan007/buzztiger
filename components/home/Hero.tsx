@@ -1,4 +1,5 @@
 "use client";
+import { srcset } from "@/lib/asset";
 import { useEffect, useRef, useState } from "react";
 import TLink from "../TLink";
 import { Arrow, Glasses } from "../Icons";
@@ -62,8 +63,8 @@ export default function Hero() {
             <figure className="hero-reel" ref={reelRef} data-cursor="Roar">
               {reel.map((r, k) => (
                 <div className="slide" key={r.i.src}>
-                  <img className="bg" src={asset(r.i.src)} alt="" aria-hidden="true" loading={k < 2 ? "eager" : "lazy"} />
-                  <img className="fg" src={asset(r.i.src)} alt={r.t} width={r.i.w} height={r.i.h} loading={k < 2 ? "eager" : "lazy"} fetchPriority={k === 0 ? "high" : "auto"} />
+                  <img className="bg" src={asset(r.i.src)} srcSet={srcset(r.i)} sizes="200px" alt="" aria-hidden="true" loading={k < 2 ? "eager" : "lazy"} />
+                  <img className="fg" src={asset(r.i.src)} srcSet={srcset(r.i)} sizes="(max-width: 900px) 92vw, 30vw" alt={r.t} width={r.i.w} height={r.i.h} loading={k < 2 ? "eager" : "lazy"} fetchPriority={k === 0 ? "high" : "auto"} />
                 </div>
               ))}
               <figcaption aria-live="polite">{cap}</figcaption>

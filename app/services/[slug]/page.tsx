@@ -4,7 +4,7 @@ import PageHero from "@/components/PageHero";
 import TLink from "@/components/TLink";
 import { Arrow } from "@/components/Icons";
 import { services } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, srcset } from "@/lib/asset";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -40,7 +40,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <TLink href="/contact/" className="btn" data-magnetic>Start a {s.name.toLowerCase()} project <span className="dot"><Arrow /></span></TLink>
             </div>
           </div>
-          <div className="pic" data-reveal><img src={asset(s.hero.src)} alt="" width={s.hero.w} height={s.hero.h} /></div>
+          <div className="pic" data-reveal><img src={asset(s.hero.src)} srcSet={srcset(s.hero)} sizes="(max-width: 860px) 92vw, 33vw" alt="" width={s.hero.w} height={s.hero.h} /></div>
         </div>
       </section>
 
@@ -54,7 +54,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             {s.items.map((it, k) =>
               hasImgs && it.img ? (
                 <div className="item" key={it.name}>
-                  <img src={asset(it.img.src)} alt="" width={it.img.w} height={it.img.h} loading="lazy" />
+                  <img src={asset(it.img.src)} srcSet={srcset(it.img)} sizes="(max-width: 600px) 92vw, 300px" alt="" width={it.img.w} height={it.img.h} loading="lazy" />
                   <h3 className="d d-s">{it.name}</h3>
                 </div>
               ) : (
@@ -77,7 +77,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
             <div className="wgrid" data-reveal="stagger">
               {s.work.map((w) => (
-                <figure key={w.src} style={{ cursor: "default" }}><img src={asset(w.src)} alt="" width={w.w} height={w.h} loading="lazy" /></figure>
+                <figure key={w.src} style={{ cursor: "default" }}><img src={asset(w.src)} srcSet={srcset(w)} sizes="(max-width: 860px) 92vw, 33vw" alt="" width={w.w} height={w.h} loading="lazy" /></figure>
               ))}
             </div>
           </div>

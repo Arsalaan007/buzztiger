@@ -1,4 +1,5 @@
 "use client";
+import { srcset } from "@/lib/asset";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import TLink from "./TLink";
@@ -101,8 +102,8 @@ export default function Header() {
           <div className="menu-photo">
             {menuPhotos.map((p, i) => (
               <div key={p.src} className={`mp ${i === hover ? "on" : ""}`}>
-                <img className="bg" src={asset(p.src)} alt="" loading="lazy" />
-                <img className="fg" src={asset(p.src)} alt="" loading="lazy" />
+                <img className="bg" src={asset(p.src)} srcSet={srcset(p)} sizes="200px" alt="" loading="lazy" />
+                <img className="fg" src={asset(p.src)} srcSet={srcset(p)} sizes="(max-width: 860px) 10vw, 35vw" alt="" loading="lazy" />
               </div>
             ))}
             <img className="mark" src={asset("/img/cropped-Logo-white.png")} alt="" style={{ opacity: 1, transform: "none", position: "absolute", inset: "auto auto 18px 20px", width: 64, height: "auto" }} />

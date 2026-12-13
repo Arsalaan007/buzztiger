@@ -3,7 +3,7 @@ import PageHero from "@/components/PageHero";
 import TLink from "@/components/TLink";
 import { Arrow } from "@/components/Icons";
 import { team } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, srcset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Team",
@@ -20,7 +20,7 @@ export default function Team() {
 
       <section className="light pad">
         <div className="wrap founder">
-          <div className="pic" data-reveal><img src={asset(founder.photo!.src)} alt={founder.n} width={founder.photo!.w} height={founder.photo!.h} /></div>
+          <div className="pic" data-reveal><img src={asset(founder.photo!.src)} srcSet={srcset(founder.photo!)} sizes="(max-width: 860px) 92vw, 40vw" alt={founder.n} width={founder.photo!.w} height={founder.photo!.h} /></div>
           <div>
             <span className="tag" data-reveal>{founder.r}</span>
             <h2 className="d d-xl" data-split style={{ marginTop: 20 }}>{founder.n}</h2>

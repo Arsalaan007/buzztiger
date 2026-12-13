@@ -6,7 +6,7 @@ import Words from "@/components/Words";
 import TLink from "@/components/TLink";
 import { Arrow, Bolt, Glasses } from "@/components/Icons";
 import { services, stats, work, imgs, img, press } from "@/lib/data";
-import { asset } from "@/lib/asset";
+import { asset, srcset } from "@/lib/asset";
 
 const mosaicCols = [
   [img("foodhi", 1), img("fashion", 3), img("skincare", 3), img("jewellery", 1)],
@@ -75,7 +75,7 @@ export default function Home() {
                     </TLink>
                   </div>
                 </div>
-                <div className="card-r card-r--photo"><img src={asset((s.card ?? s.hero).src)} alt={`${s.name} work by Buzz Tiger`} width={(s.card ?? s.hero).w} height={(s.card ?? s.hero).h} loading="lazy" /></div>
+                <div className="card-r card-r--photo"><img src={asset((s.card ?? s.hero).src)} srcSet={srcset((s.card ?? s.hero))} sizes="(max-width: 860px) 92vw, 45vw" alt={`${s.name} work by Buzz Tiger`} width={(s.card ?? s.hero).w} height={(s.card ?? s.hero).h} loading="lazy" /></div>
               </article>
             ))}
           </div>
@@ -97,7 +97,7 @@ export default function Home() {
             {mosaicCols.map((col, c) => (
               <div className="col" key={c} data-parallax={c % 2 ? "-8" : "8"}>
                 {[...col, ...col.slice(0, 2)].map((p, k) => (
-                  <img key={k} src={asset(p.src)} alt="" width={p.w} height={p.h} loading="lazy" />
+                  <img key={k} src={asset(p.src)} srcSet={srcset(p)} sizes="(max-width: 760px) 46vw, 24vw" alt="" width={p.w} height={p.h} loading="lazy" />
                 ))}
               </div>
             ))}
@@ -112,10 +112,10 @@ export default function Home() {
         </div>
         <div className="logos" style={{ display: "grid", gap: 14 }}>
           <Marquee speed={45}>
-            {imgs("clients").slice(0, 8).map((l) => <span className="logo-tile" key={l.src}><img src={asset(l.src)} alt="" loading="lazy" width={l.w} height={l.h} /></span>)}
+            {imgs("clients").slice(0, 8).map((l) => <span className="logo-tile" key={l.src}><img src={asset(l.src)} srcSet={srcset(l)} sizes="220px" alt="" loading="lazy" width={l.w} height={l.h} /></span>)}
           </Marquee>
           <Marquee speed={45} reverse>
-            {imgs("clients").slice(8).map((l) => <span className="logo-tile" key={l.src}><img src={asset(l.src)} alt="" loading="lazy" width={l.w} height={l.h} /></span>)}
+            {imgs("clients").slice(8).map((l) => <span className="logo-tile" key={l.src}><img src={asset(l.src)} srcSet={srcset(l)} sizes="220px" alt="" loading="lazy" width={l.w} height={l.h} /></span>)}
           </Marquee>
         </div>
       </section>
@@ -132,7 +132,7 @@ export default function Home() {
           </div>
           <div className="press" data-reveal="stagger">
             {press.map((p) => (
-              <figure key={p.n}><img src={asset(p.i.src)} alt={p.n} loading="lazy" width={p.i.w} height={p.i.h} /><figcaption>{p.n}</figcaption></figure>
+              <figure key={p.n}><img src={asset(p.i.src)} srcSet={srcset(p.i)} sizes="(max-width: 760px) 46vw, 24vw" alt={p.n} loading="lazy" width={p.i.w} height={p.i.h} /><figcaption>{p.n}</figcaption></figure>
             ))}
           </div>
         </div>

@@ -1,4 +1,5 @@
 "use client";
+import { srcset } from "@/lib/asset";
 import { useEffect, useRef } from "react";
 import TLink from "../TLink";
 import { Arrow } from "../Icons";
@@ -55,7 +56,7 @@ export default function WorkScroller({ items }: { items: WorkItem[] }) {
             {items.map((w) => (
               <figure className="hz-card" key={w.src} data-cursor="View">
                 <TLink href="/work/" aria-label={w.t}>
-                  <img src={asset(w.src)} alt={w.t} width={w.w} height={w.h} loading="lazy" style={{ aspectRatio: `${w.w}/${w.h}` }} />
+                  <img src={asset(w.src)} srcSet={srcset(w)} sizes="(max-width: 860px) 80vw, 40vw" alt={w.t} width={w.w} height={w.h} loading="lazy" style={{ aspectRatio: `${w.w}/${w.h}` }} />
                 </TLink>
                 <figcaption><span>{w.t}</span><span>{w.cat}</span></figcaption>
               </figure>
