@@ -262,8 +262,8 @@ section { position: relative; }
 /* ---------- clients ---------- */
 .logos .mq-track { gap: 0; }
 .logo-tile { flex: none; width: clamp(150px, 15vw, 220px); aspect-ratio: 3 / 2; margin-right: clamp(10px, 1.4vw, 18px); background: var(--white); border: 1px solid var(--line-light); border-radius: 18px; display: grid; place-items: center; padding: 14px; }
-.logo-tile img { max-height: 100%; width: auto; object-fit: contain; filter: grayscale(1); opacity: 0.85; transition: filter 0.4s, opacity 0.4s; }
-.logo-tile:hover img { filter: none; opacity: 1; }
+.logo-tile img { max-height: 100%; width: auto; object-fit: contain; transition: transform 0.4s; }
+.logo-tile:hover img { transform: scale(1.04); }
 
 /* ---------- testimonials ---------- */
 .tst { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr); gap: clamp(24px, 4vw, 70px); }
@@ -604,3 +604,4 @@ html, main { overflow-x: clip; }
 .hover-img img { object-fit: cover; }
 .hero-static img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: none; }
 .hero-static { aspect-ratio: 4 / 5; }
+.menu-photo .mp .fill { object-fit: cover; }

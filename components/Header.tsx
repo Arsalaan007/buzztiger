@@ -5,11 +5,10 @@ import { usePathname } from "next/navigation";
 import TLink from "./TLink";
 import { Arrow, floats } from "./Icons";
 import { gsap, reduced, asset } from "@/lib/gsap";
-import { nav, site, img } from "@/lib/data";
+import { nav, site } from "@/lib/data";
 
-const menuPhotos = [
-  img("people", 1), img("people", 3), img("brand", 5), img("illo", 1), img("foodhi", 1), img("people", 2),
-];
+// one Unsplash photo per menu link, already cropped to the panel's 4:5 shape
+const menuPhotos = [1, 2, 3, 4, 5, 6].map((n) => ({ src: `/img/menu/menu-0${n}.webp`, w: 1080, h: 1350 }));
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -102,8 +101,7 @@ export default function Header() {
           <div className="menu-photo">
             {menuPhotos.map((p, i) => (
               <div key={p.src} className={`mp ${i === hover ? "on" : ""}`}>
-                <img className="bg" src={asset(p.src)} srcSet={srcset(p)} sizes="200px" alt="" loading="lazy" />
-                <img className="fg" src={asset(p.src)} srcSet={srcset(p)} sizes="(max-width: 860px) 10vw, 35vw" alt="" loading="lazy" />
+                <img className="fill" src={asset(p.src)} srcSet={srcset(p)} sizes="35vw" alt="" loading="lazy" />
               </div>
             ))}
             <img className="mark" src={asset("/img/cropped-Logo-white.png")} alt="" style={{ opacity: 1, transform: "none", position: "absolute", inset: "auto auto 18px 20px", width: 64, height: "auto" }} />

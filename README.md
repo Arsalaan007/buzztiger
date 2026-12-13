@@ -37,3 +37,5 @@ To receive submissions directly, create a form endpoint (Formspree, Web3Forms, B
 ## Photo credits
 Service and about-page photos are from [Unsplash](https://unsplash.com) (free to use under the Unsplash License).
 All other images are Buzz Tiger's own client work.
+
+Menu photos (`public/img/menu`), Unsplash IDs in order Home → Contact: photo-1559136555-9303baea8ebd, photo-1522071820081-009f0129c71c, photo-1552664730-d307ca884978, photo-1561070791-2526d30994b5, photo-1600880292203-757bb62b4baf, photo-1423666639041-f56000c27a9a.
