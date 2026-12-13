@@ -1,0 +1,945 @@
+{
+ "food": [
+  {
+   "src": "/img/food/food-01.webp",
+   "w": 308,
+   "h": 400,
+   "orig": "DSC00587-1-min.jpg"
+  },
+  {
+   "src": "/img/food/food-02.webp",
+   "w": 267,
+   "h": 400,
+   "orig": "DSC00643-min.jpg"
+  },
+  {
+   "src": "/img/food/food-03.webp",
+   "w": 267,
+   "h": 400,
+   "orig": "DSC00660-min.jpg"
+  },
+  {
+   "src": "/img/food/food-04.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "DSC00715-min.jpg"
+  },
+  {
+   "src": "/img/food/food-05.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "DSC00802-min.jpg"
+  },
+  {
+   "src": "/img/food/food-06.webp",
+   "w": 500,
+   "h": 400,
+   "orig": "DSC00849-1-min.jpg"
+  },
+  {
+   "src": "/img/food/food-07.webp",
+   "w": 500,
+   "h": 400,
+   "orig": "DSC00860-2-min.jpg"
+  },
+  {
+   "src": "/img/food/food-08.webp",
+   "w": 500,
+   "h": 400,
+   "orig": "DSC00876-min.jpg"
+  },
+  {
+   "src": "/img/food/food-09.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "DSC00946-min.jpg"
+  },
+  {
+   "src": "/img/food/food-10.webp",
+   "w": 274,
+   "h": 400,
+   "orig": "DSC00967-2-Edit1-min.jpg"
+  },
+  {
+   "src": "/img/food/food-11.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "DSC010071-min.jpg"
+  },
+  {
+   "src": "/img/food/food-12.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "IMG_8303-2-min.jpg"
+  },
+  {
+   "src": "/img/food/food-13.webp",
+   "w": 320,
+   "h": 400,
+   "orig": "IMG_8315-min.jpg"
+  }
+ ],
+ "snacks": [
+  {
+   "src": "/img/snacks/snacks-01.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "01-1.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-02.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "02-12.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-03.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "02.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-04.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "03-11.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-05.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "03.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-06.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "051.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-07.webp",
+   "w": 267,
+   "h": 400,
+   "orig": "062.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-08.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "07.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-09.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "09.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-10.webp",
+   "w": 600,
+   "h": 400,
+   "orig": "11.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-11.webp",
+   "w": 267,
+   "h": 400,
+   "orig": "18.jpg"
+  },
+  {
+   "src": "/img/snacks/snacks-12.webp",
+   "w": 267,
+   "h": 400,
+   "orig": "RED-CHILLIES1.jpg"
+  }
+ ],
+ "fashion": [
+  {
+   "src": "/img/fashion/fashion-01.webp",
+   "w": 1400,
+   "h": 934,
+   "orig": "DSC00036-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-02.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00090-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-03.webp",
+   "w": 1064,
+   "h": 1400,
+   "orig": "DSC00111-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-04.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00281-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-05.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00403-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-06.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00304-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-07.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00314-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-08.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00358-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-09.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00399-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-10.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00437-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-11.webp",
+   "w": 934,
+   "h": 1400,
+   "orig": "DSC00464-scaled.jpg"
+  },
+  {
+   "src": "/img/fashion/fashion-12.webp",
+   "w": 1400,
+   "h": 934,
+   "orig": "DSC09984-scaled.jpg"
+  }
+ ],
+ "skincare": [
+  {
+   "src": "/img/skincare/skincare-01.webp",
+   "w": 828,
+   "h": 827,
+   "orig": "IMG_2897.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-02.webp",
+   "w": 1080,
+   "h": 1080,
+   "orig": "03.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-03.webp",
+   "w": 1600,
+   "h": 1067,
+   "orig": "01-1-1-scaled.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-04.webp",
+   "w": 1067,
+   "h": 1600,
+   "orig": "03-1-1-scaled.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-05.webp",
+   "w": 1600,
+   "h": 1067,
+   "orig": "06-3-scaled.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-06.webp",
+   "w": 1067,
+   "h": 1600,
+   "orig": "DSC09360-1-scaled.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-07.webp",
+   "w": 828,
+   "h": 807,
+   "orig": "IMG_1656-1.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-08.webp",
+   "w": 828,
+   "h": 687,
+   "orig": "IMG_1658-1.jpg"
+  },
+  {
+   "src": "/img/skincare/skincare-09.webp",
+   "w": 828,
+   "h": 537,
+   "orig": "IMG_1662-1.jpg"
+  }
+ ],
+ "jewellery": [
+  {
+   "src": "/img/jewellery/jewellery-01.webp",
+   "w": 900,
+   "h": 1600,
+   "orig": "DSC01203-scaled.jpg"
+  },
+  {
+   "src": "/img/jewellery/jewellery-02.webp",
+   "w": 1600,
+   "h": 900,
+   "orig": "01-scaled.jpg"
+  },
+  {
+   "src": "/img/jewellery/jewellery-03.webp",
+   "w": 1600,
+   "h": 900,
+   "orig": "04-scaled.jpg"
+  },
+  {
+   "src": "/img/jewellery/jewellery-04.webp",
+   "w": 1600,
+   "h": 900,
+   "orig": "02-scaled.jpg"
+  },
+  {
+   "src": "/img/jewellery/jewellery-05.webp",
+   "w": 1600,
+   "h": 900,
+   "orig": "DSC01464-scaled.jpg"
+  }
+ ],
+ "editorial": [
+  {
+   "src": "/img/editorial/editorial-01.webp",
+   "w": 720,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2020-08-18-at-11.06.05-PM.jpeg"
+  },
+  {
+   "src": "/img/editorial/editorial-02.webp",
+   "w": 1280,
+   "h": 853,
+   "orig": "WhatsApp-Image-2021-01-15-at-5.27.57-PM-4.jpeg"
+  },
+  {
+   "src": "/img/editorial/editorial-03.webp",
+   "w": 720,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2020-08-18-at-8.30.16-PM.jpeg"
+  },
+  {
+   "src": "/img/editorial/editorial-04.webp",
+   "w": 853,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2021-01-15-at-5.27.57-PM-2.jpeg"
+  },
+  {
+   "src": "/img/editorial/editorial-05.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2020-08-18-at-8.30.15-PM.jpeg"
+  }
+ ],
+ "brand": [
+  {
+   "src": "/img/brand/brand-01.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2023-02-21-at-10.56.02-1.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-02.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2023-02-21-at-10.56.02-2.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-03.webp",
+   "w": 1600,
+   "h": 1600,
+   "orig": "Spotify-creative.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-04.webp",
+   "w": 1024,
+   "h": 1023,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.14-1.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-05.webp",
+   "w": 1024,
+   "h": 1023,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.14-2.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-06.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.14-3.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-07.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.14-4.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-08.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.15-1.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-09.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.15-2.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-10.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.15-4.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-11.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.15-5.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-12.webp",
+   "w": 1024,
+   "h": 1024,
+   "orig": "WhatsApp-Image-2023-04-20-at-16.02.15.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-13.webp",
+   "w": 1600,
+   "h": 1600,
+   "orig": "Cover-design-for-the-hamper-box-1.png"
+  },
+  {
+   "src": "/img/brand/brand-14.webp",
+   "w": 583,
+   "h": 413,
+   "orig": "Coffee-Card-back-.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-15.webp",
+   "w": 583,
+   "h": 413,
+   "orig": "Coffee-Card-Front.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-16.webp",
+   "w": 1600,
+   "h": 1108,
+   "orig": "Takeaway-Menu-Back.jpeg"
+  },
+  {
+   "src": "/img/brand/brand-17.webp",
+   "w": 829,
+   "h": 824,
+   "orig": "WhatsApp-Image-2020-12-17-at-3.24.07-PM.jpeg"
+  }
+ ],
+ "social": [
+  {
+   "src": "/img/social/social-01.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2021-12-04-at-10.39.02-AM.jpeg"
+  },
+  {
+   "src": "/img/social/social-02.webp",
+   "w": 1080,
+   "h": 1080,
+   "orig": "WhatsApp-Image-2021-12-04-at-10.39.05-AM.jpeg"
+  },
+  {
+   "src": "/img/social/social-03.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2021-12-04-at-10.39.03-AM.jpeg"
+  },
+  {
+   "src": "/img/social/social-04.webp",
+   "w": 1080,
+   "h": 1080,
+   "orig": "WhatsApp-Image-2021-12-04-at-10.39.04-AM.jpeg"
+  },
+  {
+   "src": "/img/social/social-05.webp",
+   "w": 829,
+   "h": 812,
+   "orig": "ca1-1.jpeg"
+  },
+  {
+   "src": "/img/social/social-06.webp",
+   "w": 829,
+   "h": 796,
+   "orig": "ca2.jpeg"
+  },
+  {
+   "src": "/img/social/social-07.webp",
+   "w": 829,
+   "h": 812,
+   "orig": "ca3.jpeg"
+  },
+  {
+   "src": "/img/social/social-08.webp",
+   "w": 828,
+   "h": 819,
+   "orig": "smm5.jpeg"
+  },
+  {
+   "src": "/img/social/social-09.webp",
+   "w": 821,
+   "h": 813,
+   "orig": "smm4.jpeg"
+  },
+  {
+   "src": "/img/social/social-10.webp",
+   "w": 828,
+   "h": 830,
+   "orig": "smm3.jpeg"
+  },
+  {
+   "src": "/img/social/social-11.webp",
+   "w": 829,
+   "h": 837,
+   "orig": "bs2.jpeg"
+  },
+  {
+   "src": "/img/social/social-12.webp",
+   "w": 828,
+   "h": 826,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.43.37-PM-1.jpeg"
+  },
+  {
+   "src": "/img/social/social-13.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.43.23-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-14.webp",
+   "w": 829,
+   "h": 824,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.43.35-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-15.webp",
+   "w": 960,
+   "h": 514,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.43.53-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-16.webp",
+   "w": 1080,
+   "h": 1080,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.44.06-PM-1.jpeg"
+  },
+  {
+   "src": "/img/social/social-17.webp",
+   "w": 1280,
+   "h": 1280,
+   "orig": "WhatsApp-Image-2022-02-24-at-2.44.07-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-18.webp",
+   "w": 828,
+   "h": 816,
+   "orig": "WhatsApp-Image-2021-09-21-at-2.22.53-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-19.webp",
+   "w": 828,
+   "h": 937,
+   "orig": "WhatsApp-Image-2021-09-21-at-2.22.54-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-20.webp",
+   "w": 829,
+   "h": 819,
+   "orig": "WhatsApp-Image-2021-09-21-at-5.15.16-PM.jpeg"
+  },
+  {
+   "src": "/img/social/social-21.webp",
+   "w": 828,
+   "h": 822,
+   "orig": "WhatsApp-Image-2021-09-21-at-5.15.15-PM.jpeg"
+  }
+ ],
+ "press": [
+  {
+   "src": "/img/press/press-01.webp",
+   "w": 900,
+   "h": 889,
+   "orig": "officialvocalforlocal.jpeg"
+  },
+  {
+   "src": "/img/press/press-02.webp",
+   "w": 674,
+   "h": 900,
+   "orig": "thebusinesspress.jpg"
+  },
+  {
+   "src": "/img/press/press-03.webp",
+   "w": 900,
+   "h": 553,
+   "orig": "ballsofsteel.jpeg"
+  },
+  {
+   "src": "/img/press/press-04.webp",
+   "w": 800,
+   "h": 600,
+   "orig": "thechannel46.jpg"
+  },
+  {
+   "src": "/img/press/press-05.webp",
+   "w": 538,
+   "h": 537,
+   "orig": "Startup_Business.png"
+  },
+  {
+   "src": "/img/press/press-06.webp",
+   "w": 746,
+   "h": 748,
+   "orig": "startupstoryin.png"
+  },
+  {
+   "src": "/img/press/press-07.webp",
+   "w": 743,
+   "h": 658,
+   "orig": "teensscript.png"
+  },
+  {
+   "src": "/img/press/press-08.webp",
+   "w": 672,
+   "h": 671,
+   "orig": "theentrepreneurethics.png"
+  }
+ ],
+ "web": [
+  {
+   "src": "/img/web/web-01.webp",
+   "w": 340,
+   "h": 900,
+   "orig": "elitetech.png"
+  },
+  {
+   "src": "/img/web/web-02.webp",
+   "w": 656,
+   "h": 900,
+   "orig": "sarahtechfinal.png"
+  }
+ ],
+ "clients": [
+  {
+   "src": "/img/clients/clients-01.webp",
+   "w": 900,
+   "h": 458,
+   "orig": "Amaro-Label.jpg"
+  },
+  {
+   "src": "/img/clients/clients-02.webp",
+   "w": 900,
+   "h": 627,
+   "orig": "Botany-bar-logo.jpg"
+  },
+  {
+   "src": "/img/clients/clients-03.webp",
+   "w": 363,
+   "h": 363,
+   "orig": "finance-box.jpg"
+  },
+  {
+   "src": "/img/clients/clients-04.webp",
+   "w": 667,
+   "h": 665,
+   "orig": "monte-carlo.jpg"
+  },
+  {
+   "src": "/img/clients/clients-05.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "Punjabi-by-nature-Logo-with-elements.jpg"
+  },
+  {
+   "src": "/img/clients/clients-06.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "RR-X-BZ-POSTS-logo-.jpg"
+  },
+  {
+   "src": "/img/clients/clients-07.webp",
+   "w": 640,
+   "h": 237,
+   "orig": "the-stitch-shop.jpg"
+  },
+  {
+   "src": "/img/clients/clients-08.webp",
+   "w": 900,
+   "h": 182,
+   "orig": "Traditions_logo.jpg"
+  },
+  {
+   "src": "/img/clients/clients-09.webp",
+   "w": 900,
+   "h": 457,
+   "orig": "unjab-maratha.jpg"
+  },
+  {
+   "src": "/img/clients/clients-10.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "wheelers.jpg"
+  },
+  {
+   "src": "/img/clients/clients-11.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "logos-of-all-clients_BT-04.png"
+  },
+  {
+   "src": "/img/clients/clients-12.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "logos-of-all-clients_BT-01.png"
+  },
+  {
+   "src": "/img/clients/clients-13.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "logos-of-all-clients_BT-03.png"
+  },
+  {
+   "src": "/img/clients/clients-14.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "logos-of-all-clients_BT-05.png"
+  },
+  {
+   "src": "/img/clients/clients-15.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "logos-of-all-clients_BT-02.png"
+  }
+ ],
+ "illo": [
+  {
+   "src": "/img/illo/illo-01.webp",
+   "w": 900,
+   "h": 600,
+   "orig": "Branding.jpg"
+  },
+  {
+   "src": "/img/illo/illo-02.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "Marketing_1.jpg"
+  },
+  {
+   "src": "/img/illo/illo-03.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "Consulting.jpg"
+  },
+  {
+   "src": "/img/illo/illo-04.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "Export-Trading-1.jpg"
+  },
+  {
+   "src": "/img/illo/illo-05.webp",
+   "w": 900,
+   "h": 900,
+   "orig": "Technical-Support_1.jpg"
+  },
+  {
+   "src": "/img/illo/illo-06.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Innovation.jpg"
+  },
+  {
+   "src": "/img/illo/illo-07.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Voice-Roar.jpg"
+  },
+  {
+   "src": "/img/illo/illo-08.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Technical-Strategy.jpg"
+  },
+  {
+   "src": "/img/illo/illo-09.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Branding-1.jpg"
+  },
+  {
+   "src": "/img/illo/illo-10.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Photography.jpg"
+  },
+  {
+   "src": "/img/illo/illo-11.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Content-Strategy.jpg"
+  },
+  {
+   "src": "/img/illo/illo-12.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Collaboration-Association.jpg"
+  },
+  {
+   "src": "/img/illo/illo-13.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "UI_UX.jpg"
+  },
+  {
+   "src": "/img/illo/illo-14.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Website-Development-Maintenance.jpg"
+  },
+  {
+   "src": "/img/illo/illo-15.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "SEO.jpg"
+  },
+  {
+   "src": "/img/illo/illo-16.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Skincare.jpg"
+  },
+  {
+   "src": "/img/illo/illo-17.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Wellness-lifestyle.jpg"
+  },
+  {
+   "src": "/img/illo/illo-18.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Food-Bev.jpg"
+  },
+  {
+   "src": "/img/illo/illo-19.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "FOOD-Bev-Vet.jpg"
+  },
+  {
+   "src": "/img/illo/illo-20.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Clothing-Textile.jpg"
+  },
+  {
+   "src": "/img/illo/illo-21.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Nutraceuticals.jpg"
+  },
+  {
+   "src": "/img/illo/illo-22.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Automobile-tech.jpg"
+  },
+  {
+   "src": "/img/illo/illo-23.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Marketing.jpg"
+  },
+  {
+   "src": "/img/illo/illo-24.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Technical.jpg"
+  },
+  {
+   "src": "/img/illo/illo-25.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "Legal.jpg"
+  },
+  {
+   "src": "/img/illo/illo-26.webp",
+   "w": 500,
+   "h": 500,
+   "orig": "HR.jpg"
+  }
+ ],
+ "team": [
+  {
+   "src": "/img/team/team-01.webp",
+   "w": 828,
+   "h": 822,
+   "orig": "Srishti.jpeg"
+  }
+ ],
+ "people": [
+  {
+   "src": "/img/people/people-01.webp",
+   "w": 1600,
+   "h": 1066
+  },
+  {
+   "src": "/img/people/people-02.webp",
+   "w": 1600,
+   "h": 1066
+  },
+  {
+   "src": "/img/people/people-03.webp",
+   "w": 1600,
+   "h": 1196
+  },
+  {
+   "src": "/img/people/people-04.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ ],
+ "candle": [
+  {
+   "src": "/img/candle/candle-01.webp",
+   "w": 1200,
+   "h": 1600
+  }
+ ],
+ "foodhi": [
+  {
+   "src": "/img/foodhi/foodhi-01.webp",
+   "w": 1233,
+   "h": 1800
+  },
+  {
+   "src": "/img/foodhi/foodhi-02.webp",
+   "w": 1440,
+   "h": 1800
+  }
+ ]
+}
