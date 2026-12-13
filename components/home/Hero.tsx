@@ -44,7 +44,7 @@ export default function Hero() {
         <div className="hero-foot">
           <p>We build a permanently positive place for your brand in the minds of its audience. Branding, marketing, technical solutions, consultancy and export trading, from Mumbai to the world.</p>
           <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
-            <TLink href="/work/" className="btn" data-magnetic>See the work <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/work/" className="btn">See the work <span className="dot"><Arrow /></span></TLink>
             <span className="scroll-cue"><i />Scroll</span>
           </div>
         </div>

@@ -37,7 +37,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               {s.body.map((b) => <p key={b} className="muted" style={{ fontSize: "1.1rem" }}>{b}</p>)}
             </div>
             <div data-reveal style={{ marginTop: 10 }}>
-              <TLink href="/contact/" className="btn" data-magnetic>Start a {s.name.toLowerCase()} project <span className="dot"><Arrow /></span></TLink>
+              <TLink href="/contact/" className="btn">Start a {s.name.toLowerCase()} project <span className="dot"><Arrow /></span></TLink>
             </div>
           </div>
           <div className="pic" data-reveal><img src={asset(s.hero.src)} srcSet={srcset(s.hero)} sizes="(max-width: 860px) 92vw, 33vw" alt="" width={s.hero.w} height={s.hero.h} /></div>
@@ -84,7 +84,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <TLink href={`/services/${next.slug}/`} className="orange next-svc" data-cursor="Next">
+      <TLink href={`/services/${next.slug}/`} className="orange next-svc">
         <div className="wrap">
           <span className="tag">Next service</span>
           <p className="d d-xl" style={{ marginTop: 20 }}>{next.name} →</p>

@@ -24,7 +24,7 @@ export default function Services() {
           <h2 className="d d-l" data-split>Not sure where to start?</h2>
           <div data-reveal>
             <p className="lead" style={{ color: "var(--grey)" }}>Tell us where your brand is today and where you want it to be. We will map the services that get you there, and nothing you don&apos;t need. #budgetfriendly</p>
-            <TLink href="/contact/" className="btn dark" data-magnetic>Talk to us <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/contact/" className="btn dark">Talk to us <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>

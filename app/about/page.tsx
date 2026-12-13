@@ -141,7 +141,7 @@ export default function About() {
           <h2 className="d" data-split>Ready to<br />roar?</h2>
           <div className="cta-row">
             <p className="lead" style={{ margin: 0 }}>{services.map((s) => s.name).join(" · ")}</p>
-            <TLink href="/contact/" className="btn dark" data-magnetic>Start a project <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/contact/" className="btn dark">Start a project <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>

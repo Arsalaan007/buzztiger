@@ -48,7 +48,7 @@ export default function WorkGrid({ items }: { items: WorkItem[] }) {
       </div>
       <div className="wgrid" ref={grid}>
         {shown.map((w, i) => (
-          <figure key={w.src} data-flip-id={w.src} data-cursor="View" tabIndex={0} role="button" aria-label={`Open ${w.t}`}
+          <figure key={w.src} data-flip-id={w.src} tabIndex={0} role="button" aria-label={`Open ${w.t}`}
             onClick={() => setOpen(i)} onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setOpen(i))}>
             <img src={asset(w.src)} srcSet={srcset(w)} sizes="(max-width: 600px) 92vw, (max-width: 1000px) 46vw, 31vw" alt={w.t} width={w.w} height={w.h} loading={i < 6 ? "eager" : "lazy"} />
             <figcaption><span>{w.t}</span><span>{w.cat}</span></figcaption>

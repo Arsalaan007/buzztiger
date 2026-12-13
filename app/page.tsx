@@ -43,7 +43,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 50 }} data-reveal>
-            <TLink href="/about/" className="btn dark" data-magnetic>Know more about us <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/about/" className="btn dark">Know more about us <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>
@@ -145,7 +145,7 @@ export default function Home() {
           <h2 className="d" data-split style={{ marginTop: 24 }}>Let&apos;s make<br />some noise.</h2>
           <div className="cta-row">
             <p className="lead" style={{ margin: 0 }}>Tell us about your brand and where you want it to go.</p>
-            <TLink href="/contact/" className="btn dark" data-magnetic>Start a project <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/contact/" className="btn dark">Start a project <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>

@@ -72,8 +72,8 @@ export default function Header() {
             <img src={asset("/img/Logo-white.png")} alt="Buzz Tiger" width={524} height={108} />
           </TLink>
           <div className="hdr-r">
-            <TLink href="/contact/" className="btn" data-cursor="hov">Let&apos;s talk <span className="dot"><Arrow /></span></TLink>
-            <button className="burger" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen((v) => !v)} data-cursor="hov">
+            <TLink href="/contact/" className="btn">Let&apos;s talk <span className="dot"><Arrow /></span></TLink>
+            <button className="burger" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen((v) => !v)}>
               {open ? "Close" : "Menu"} <i aria-hidden="true" />
             </button>
           </div>

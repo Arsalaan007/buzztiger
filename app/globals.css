@@ -158,14 +158,6 @@ section { position: relative; }
 .pt img { width: clamp(180px, 22vw, 280px); height: auto; }
 
 /* ---------- cursor ---------- */
-.cur { position: fixed; left: 0; top: 0; z-index: 200; pointer-events: none; }
-.cur-dot { position: fixed; left: 0; top: 0; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--orange); pointer-events: none; z-index: 201; }
-.cur-ring { position: fixed; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; border: 1px solid rgba(255, 114, 59, 0.7); display: grid; place-items: center; pointer-events: none; z-index: 200; transition: width 0.35s var(--ease), height 0.35s var(--ease), margin 0.35s var(--ease), background 0.3s, border-color 0.3s; }
-.cur-ring span { font: 700 0.78rem/1 var(--text); color: var(--black); opacity: 0; transition: opacity 0.2s; }
-.cur-ring.big { width: 96px; height: 96px; margin: -48px 0 0 -48px; background: var(--orange); border-color: var(--orange); }
-.cur-ring.big span { opacity: 1; }
-.cur-ring.hov { width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(255, 114, 59, 0.14); }
-@media (hover: none), (pointer: coarse) { .cur-dot, .cur-ring { display: none; } }
 
 /* ---------- hero (home) ---------- */
 .hero { min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: calc(var(--header-h) + 24px); padding-bottom: clamp(24px, 4vw, 48px); overflow: hidden; }

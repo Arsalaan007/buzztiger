@@ -24,7 +24,7 @@ export default function Work() {
           <h2 className="d" data-split>Your brand<br />could be next.</h2>
           <div className="cta-row">
             <p className="lead" style={{ margin: 0 }}>Let&apos;s build the next one together.</p>
-            <TLink href="/contact/" className="btn dark" data-magnetic>Start a project <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/contact/" className="btn dark">Start a project <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>

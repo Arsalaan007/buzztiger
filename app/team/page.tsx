@@ -58,7 +58,7 @@ export default function Team() {
           <h2 className="d" data-split>Join the<br />pride.</h2>
           <div className="cta-row">
             <p className="lead" style={{ margin: 0 }}>Want to roar with us? Drop the pride a line.</p>
-            <TLink href="/contact/" className="btn dark" data-magnetic>Get in touch <span className="dot"><Arrow /></span></TLink>
+            <TLink href="/contact/" className="btn dark">Get in touch <span className="dot"><Arrow /></span></TLink>
           </div>
         </div>
       </section>
