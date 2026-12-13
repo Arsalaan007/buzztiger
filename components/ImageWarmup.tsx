@@ -16,6 +16,7 @@ export default function ImageWarmup() {
     const run = () => {
       // order by distance from the current scroll position: nearest sections first
       const imgs = Array.from(document.querySelectorAll<HTMLImageElement>('main img[loading="lazy"], .menu img[loading="lazy"]'))
+        .filter((el) => !(el.closest(".menu-photo") && getComputedStyle(el.closest(".menu-photo")!).display === "none"))
         .map((el) => ({ el, d: Math.abs(el.getBoundingClientRect().top) }))
         .sort((a, b) => a.d - b.d)
         .map((x) => x.el);

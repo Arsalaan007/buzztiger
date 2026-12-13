@@ -15,6 +15,12 @@ export const pageUrl = (href: string) => {
   return b + (clean === "" ? "index.html" : clean.replace(/\/?$/, "/") + "index.html");
 };
 
-/** Responsive sources: a 720px "-sm" copy exists for every image wider than 760px. */
-export const srcset = (img: { src: string; w: number }) =>
-  img.w > 760 ? `${asset(img.src.replace(/\.webp$/, "-sm.webp"))} 720w, ${asset(img.src)} ${img.w}w` : undefined;
+/** Responsive sources: "-sm" (720px) for images wider than 760px, "-md" (1080px) for images wider than 1120px. */
+export const srcset = (img: { src: string; w: number }) => {
+  if (img.w <= 760) return undefined;
+  const v = (s: string) => asset(img.src.replace(/\.webp$/, s + ".webp"));
+  const parts = [`${v("-sm")} 720w`];
+  if (img.w > 1120) parts.push(`${v("-md")} 1080w`);
+  parts.push(`${asset(img.src)} ${img.w}w`);
+  return parts.join(", ");
+};
