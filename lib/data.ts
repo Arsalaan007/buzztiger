@@ -227,7 +227,7 @@ export const team: { n: string; r: string; q?: string; photo?: Img }[] = [
   { n: "Srishti Rishi", r: "CEO & Founder", q: "Can't stop. Won't stop.", photo: img("team", 1) },
   { n: "Gopi Kanani", r: "Head of Marketing & Strategy", q: "You can't spell strategy and my name without a G." },
   { n: "Suhasini Vivek", r: "Head of Creativity & Design", q: "There are three responses to a piece of design: yes, no, and WOW! Wow is the one to aim for." },
-  { n: "Arsalaan Khan", r: "Tech Head" },
+  { n: "Arsalaan Khan", r: "Tech Head", q: "A senior developer doesn't just write code. They make good decisions that prevent problems." },
   { n: "Dhanesh Unnikrishnan", r: "Photography & Videography Director", q: "A creative maverick floating through the industry with his camera." },
   { n: "Apeksha Parekh", r: "Legal Advisor", q: "Making sure your ideas and words are valuable and legally well protected." },
 ];
