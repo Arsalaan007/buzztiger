@@ -320,7 +320,8 @@ section { position: relative; }
   .prin { grid-template-columns: 1fr; }
   .prin > div { border-right: 0 !important; padding-left: 0 !important; }
 }
-.wide-pic { position: relative; aspect-ratio: 1400 / 1046; max-height: 82vh; width: 100%; overflow: hidden; border-radius: 26px; }
+.wide-pic { position: relative; height: clamp(360px, 70vh, 760px); overflow: hidden; border-radius: 26px; }
+@media (max-width: 860px) { .wide-pic { height: auto; aspect-ratio: 1400 / 1046; } }
 .wide-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; transform-origin: 50% 25%; }
 
 /* ---------- services index ---------- */
